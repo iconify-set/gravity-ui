@@ -52,7 +52,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [YANDEX LLC](https://github.com/gravity-ui/icons/) |
 | License | [MIT](https://github.com/gravity-ui/icons/blob/main/LICENSE) (`MIT`) |
 | Category | UI 16px / 32px |
-| Upstream version | 2.24.0 |
+| Upstream version | 2.24.1 |
 | Grid height | 16px |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Precise Shapes, Has Padding |
